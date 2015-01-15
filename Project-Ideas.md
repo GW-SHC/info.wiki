@@ -26,23 +26,34 @@ Provide a paravirtualization layer to an embedded system OS (such as `FreeRTOS`)
 *Status*: In progress
 
 - First draft of code is done by Jobin, Neel, and Eric
-- Needs cleaning up and testing to be merged into mainline *Composite*
+
+### TODO
+
+- Needs cleaning up
+- Needs testing
+- Needs to be merged into mainline *Composite*
 
 ## TLR
 
-See the TLR repo.
+See the TLR repo.  Needs more info here.
 
 *Status*: Needs a lead.
 
+### TODO
+
+- Define a set of project goals.
+- Make a list of small changes and enhancements.
+- Hack hack hack!
+
 ## Fast, slim, JSON Parsing
 
-See the mailing list for an outline.
+See the mailing list for an outline.  Needs more info here.
 
 *Status*:  Needs a lead.
 
 ## Rump -> Composite
 
-Discussed at SHC meeting on 1/14.
+Discussed at SHC meeting on 1/14.  See the rump repo.
 
 *Status*:  Needs a lead.
 
