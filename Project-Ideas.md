@@ -55,6 +55,6 @@ See the mailing list for an outline.  Needs more info here.
 
 Discussed at SHC meeting on 1/14.  See the rump repo.
 
-Leads: Lucas, Robbie
+_Leads_: Lucas, Robbie
 
 ## Add your projects here...
