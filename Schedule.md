@@ -6,9 +6,11 @@ We'll have a meeting with Gabe about every two weeks, but the members will meet 
 
 ## Tracks
 ### Learning C
-- Be apart of SHC to learn C at your own pace. This is the starting location of all SHC members as C is prerequisite for the other two tracks.
-+ Time Commitment: minimal
+- Learn C at your own pace. Use SHC's c-bootstrap to quickly learn the language. This is the starting location of all SHC members as C is prerequisite for the other two tracks.
++ **Time Commitment**: _minimal_
 ### Projects
+- Either join or create your own idea for a C related project. These projects are open to any and all ideas and should be complex enough to be considered a semester long work in progress.
++ **Time Commitment**: _substantial_ 
 ### Research
 
 ## Meeting Record
