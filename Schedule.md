@@ -5,11 +5,11 @@
 We'll have a meeting with Gabe about every two weeks, but the members will meet more frequently to work thorough the boot-up phase of the group.
 
 ## Tracks
-    ### Learning C
-    - Be apart of SHC to learn C at your own pace. This is the starting location of all SHC members as C is prerequisite for the other two tracks.
-    + Time Commitment: minimal
-    ### Projects
-    ### Research
+### Learning C
+- Be apart of SHC to learn C at your own pace. This is the starting location of all SHC members as C is prerequisite for the other two tracks.
++ Time Commitment: minimal
+### Projects
+### Research
 
 ## Meeting Record
 
