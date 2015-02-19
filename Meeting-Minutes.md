@@ -26,6 +26,6 @@
   + Sockets and packet crafting
   + Packet transmission and HTTP
   + Browser parsing HTML
-  + He modeled his presentation off of (this site)[https://github.com/alex/what-happens-when]
+  + He modeled his presentation off of [this site](https://github.com/alex/what-happens-when)
 
--- **2/18/2015** -- 
+- **2/18/2015** -- 
