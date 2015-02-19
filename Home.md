@@ -1,4 +1,4 @@
-# Welcome to the info wiki!
+# Welcome the George Washington University Systems Hacking Club
 
 ## Tracks
 
