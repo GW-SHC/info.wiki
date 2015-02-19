@@ -7,3 +7,5 @@
   + Benefits and drawbacks of JIT compilation, which brought us into a discussion of how ART worked
   + Layers of Android security. Includes a discussion of Linux DAC policy (and how Android differs from common Linux systems) and how SELinux interacts with the system
   + Discussed how Android can do IPC (Binders) and looked through the source to see how it was implemented
+
+Slides and references for this talk can be found at the [companion webpage](http://phil-lopreiato.github.io/droidsys/)
