@@ -1,0 +1,2 @@
+**1/14/15** -- First meeting of the new semester, discussed the three "tracks" of commitment in SHC (see above). There was an overview of the current projects.
+ + *TODOs*: EVERYONE -- identify which track you want to follow and choose a project accordingly. Determine your positions in your project, be it a lead or contributor. Dive into project.
