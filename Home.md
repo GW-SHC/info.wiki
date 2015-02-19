@@ -1,5 +1,11 @@
 # Welcome the George Washington University Systems Hacking Club
 
+**Direct yourself with the following links:**
+
+  - [Project Ideas](https://github.com/GW-SHC/info/wiki/Project-Ideas)
+  - [Reading List](https://github.com/GW-SHC/info/wiki/Reading-List)
+  - [Schedule](https://github.com/GW-SHC/info/wiki/Schedule)
+
 ## Tracks
 
 **Students that are a member of SHC will have to follow one of three tracks**
@@ -15,9 +21,3 @@
 ### Research
 - Being the larges time and work commitment, the research track spans into the summer. These projects are not open ended like the previous track and are geared towards assisting in the development of the Composite OS. 
  + **Time Commitment**: _maximum_
-
-**Direct yourself with the following links:**
-
-  - [Project Ideas](https://github.com/GW-SHC/info/wiki/Project-Ideas)
-  - [Reading List](https://github.com/GW-SHC/info/wiki/Reading-List)
-  - [Meeting Minutes](https://github.com/GW-SHC/info/wiki/Meeting-Minutes)
