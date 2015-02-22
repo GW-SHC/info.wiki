@@ -4,3 +4,5 @@
 - http://news.ycombinator.com -- Hacker news.  Not the most useful forum for learning, but still fun blog posts.
 - http://programming.reddit.com -- same.
 - http://phil-lopreiato.github.io/gdb-workshop -- A tutorial for learning the GNU Debugger (GDB)
+- https://github.com/angrave/SystemProgramming/wiki -- Systems and OS text book
+- https://github.com/0xAX/linux-insides/tree/master/Booting -- How the Linux kernel boots
