@@ -9,3 +9,4 @@
 - [**2/4/15** -- How to Read Through Large Code Bases](https://github.com/GW-SHC/info/wiki/How-to-Read-Through-Large-Code-Bases)
 - [**2/11/15** -- What happens when you hit enter...](https://github.com/GW-SHC/info/wiki/What-Happens-When-You-Hit-Enter)
 - [**2/18/15** -- Brief Overview of the Android Software Stack](https://github.com/GW-SHC/info/wiki/Android-Architecture)
+- **2/25/15** -- Meeting canceled
