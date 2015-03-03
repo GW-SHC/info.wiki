@@ -5,7 +5,7 @@
 - [**10/1/14** -- Inaugural meeting](https://github.com/GW-SHC/info/wiki/Inaugural-Meeting)
 - [**1/14/15** -- First meeting of spring semester 2015](https://github.com/GW-SHC/info/wiki/First-meeting-spring-2015)
 - [**1/21/15** -- What Do I Even?](https://github.com/GW-SHC/info/wiki/What-Do-I-Even%3F)
-- [**1/28/15** -- When a rump wants to alloc, free, and put char, the story of a hypercall.](https://github.com/GW-SHC/info/wiki/The-Rump-Kernel-Trilogy:-The-Rump-Emerges,-level-1-Walkthrough.)
+- [**1/28/15** -- An initial rump code walkthrough (attempt).](https://github.com/GW-SHC/info/wiki/The-Rump-Kernel-Trilogy:-The-Rump-Emerges,-level-1-Walkthrough.)
 - [**2/4/15** -- How to Read Through Large Code Bases](https://github.com/GW-SHC/info/wiki/How-to-Read-Through-Large-Code-Bases)
 - [**2/11/15** -- What happens when you hit enter...](https://github.com/GW-SHC/info/wiki/What-Happens-When-You-Hit-Enter)
 - [**2/18/15** -- Brief Overview of the Android Software Stack](https://github.com/GW-SHC/info/wiki/Android-Architecture)
