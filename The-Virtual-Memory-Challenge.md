@@ -22,7 +22,7 @@ The question: **The lookup function must be fast.  It should include no loops.  
 
 If memory is not in the page-table, it traps to a page-fault handler.  Lets check those out!
 
-The question: **Find the page-fault handler in **NetBSD** and in **xv6**.  How do the two differ?  What are the general functionalities that each of them perform?**
+The question: **Find the page-fault handler in NetBSD and in xv6.  How do the two differ?  What are the general functionalities that each of them perform?**
 
 ## Hardware
 
