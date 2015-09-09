@@ -6,6 +6,11 @@
   - [Reading List](https://github.com/GW-SHC/info/wiki/Reading-List)
   - [Schedule](https://github.com/GW-SHC/info/wiki/Schedule)
 
+## Weekly meetings
+
+- Attend, present, lead discussions, and learn about *cool stuff*.  This group is all about how systems work, and how to hack them together.  Come with enthusiasm and your ideas.
+ + **Time Commitment**: _average_ 
+
 ## Tracks
 
 **Students that are a member of SHC will have to follow one of three tracks**
