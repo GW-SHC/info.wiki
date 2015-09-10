@@ -27,7 +27,7 @@
  - Pages, CPU, allocation, blah, blah
  - Scheduling (Robbie)
  - networking stack (Beshoi, Victoria, Neel)
-
+- What is Rump Kernels? (Robbie, Luke)
 
 ## What we don't talk about in these parts
 
