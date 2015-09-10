@@ -24,8 +24,9 @@
  - static ring buffer
 - System organization
  - How do memory?
- - Pages, CPU, allocation, blah, blah
- - Scheduling (Robbie)
+ - Pages, CPU, blah, blah
+ - memory management (Robbie)
+ - Scheduling (Robbie, Eric)
  - networking stack (Beshoi, Victoria, Neel)
 - What is Rump Kernels? (Robbie, Luke)
 
