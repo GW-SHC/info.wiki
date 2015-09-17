@@ -29,6 +29,7 @@
  - Scheduling (Robbie, Eric)
  - networking stack (Beshoi, Victoria, Neel)
 - What is Rump Kernels? (Robbie, Luke)
+- How does GC (Gabe)
 
 ## What we don't talk about in these parts
 
