@@ -40,5 +40,5 @@
 - Fight club
 - Thurston and death by 15 knives
 - Terry Davis
-- Forking, with respect to the next item
-- Recursion, with respect to the previous item
+[- Forking, with respect to the next item
+- Recursion, with respect to the previous item](http://asm.wtf/fork.png)
