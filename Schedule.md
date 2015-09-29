@@ -2,6 +2,8 @@
 
 **These are the talks that we have had, please click on one for more information**
 
+## Spring 2015
+
 - [**10/1/14** -- Inaugural meeting](https://github.com/GW-SHC/info/wiki/Inaugural-Meeting)
 - [**1/14/15** -- First meeting of spring semester 2015](https://github.com/GW-SHC/info/wiki/First-meeting-spring-2015)
 - [**1/21/15** -- What Do I Even?](https://github.com/GW-SHC/info/wiki/What-Do-I-Even%3F)
@@ -14,3 +16,12 @@
 - **3/11/15** -- No meeeting, Spring Break :D 
 - [**3/18/15** -- Shadowrun Overview](https://github.com/GW-SHC/info/wiki/Shadowrun-Overview)
 - [**3/25/15** -- xv6 Operating System Code Review](https://github.com/GW-SHC/info/wiki/xv6-Operating-System-Code-Review)
+
+## Fall 2015
+ - **9/9/2015** -- First Meeting, get acquainted and create [list of meeting ideas](https://github.com/GW-SHC/info/wiki/SHC-Fall-'15-Discussion-Ideas)
+ - [**9/16/2015** -- Overview of the Android System](https://github.com/GW-SHC/info/wiki/Android-Architecture)
+ - **9/23/2015** -- Discussion about Garbage Collection Techniques
+ - **9/30/2015** -- How Does Memory Work?
+ - **10/7/2015** -- Discussions about the networking stack and process scheduling
+ - **10/14/2015** -- Introductions to common systems data structures
+ - **10/21/2015** -- Overview of DPDK
