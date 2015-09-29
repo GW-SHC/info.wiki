@@ -20,7 +20,7 @@
 ## Fall 2015
  - **9/9/2015** -- First Meeting, get acquainted and create [list of meeting ideas](https://github.com/GW-SHC/info/wiki/SHC-Fall-'15-Discussion-Ideas)
  - [**9/16/2015** -- Overview of the Android System](https://github.com/GW-SHC/info/wiki/Android-Architecture)
- - **9/23/2015** -- Discussion about Garbage Collection Techniques
+ - [**9/23/2015** -- Discussion about Garbage Collection Techniques](https://github.com/GW-SHC/info/wiki/Garbage-Collection-Basics)
  - **9/30/2015** -- How Does Memory Work?
  - **10/7/2015** -- Discussions about the networking stack and process scheduling
  - **10/14/2015** -- Introductions to common systems data structures
