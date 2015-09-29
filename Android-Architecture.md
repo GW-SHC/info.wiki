@@ -1,4 +1,9 @@
-**2/18/15** -- Phil Lopreiato gave a talk about some different levels of the Android software stack. We started from the bottom up and covered:
+**9/16/15** -- Phil Lopreiato refreshed the talk and added some more in-depth information about the following:
+  + More details about ART (what gets compiled and how it works)
+  + Added information about what causes frame drops and how Choreographer works
+  + General presentation refresh
+
+**2/18/15** -- Phil Lopreiato gave a talk about some different levels of the Android software stack. We started from the bottom up and covered the following.
   + Android app components and the Activity lifecycle
   + Some of the modifications made to the Linux kernel and why they were done that way
   + The Bionic C Library
