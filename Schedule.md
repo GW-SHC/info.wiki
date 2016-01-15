@@ -26,3 +26,16 @@
  - **10/14/2015** -- Discussions about the networking stack and process scheduling
  - **10/21/2015** -- Introductions to common systems data structures
  - **10/28/2015** -- Overview of DPDK
+
+## Spring 2016
+ - **1/22/2016** -- Android Rendering at 60fps (Phil)
+ - **1/29/2016** -- Linux Kernel Networking APIs (Neel)
+ - **2/5/2016** -- Tensorflow & Machine Learning (Michael)
+ - **2/12/2016** -- Systems Design Structures (Lucas)
+ - **2/19/2016** -- Virtualization & Hypervisors (Robbie/Neel)
+ - **2/26/2016** -- Doom Code Walkthough (Victoria/Michael)
+ - Dates TBD:
+  - Scaling Git (Phil)
+  - DPDK/NFV/OpenNetVM (Neel)
+  - Chrome Sandbox (Gabe)
+  - Static Code Analysis (Beshoi)
