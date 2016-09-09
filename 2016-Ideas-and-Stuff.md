@@ -11,7 +11,7 @@
 ## Project Ideas
  - Build a messaging service
  - Do stuff with the webserver
- - Learn Rust!
+ - Learn Rust! Reimplement the webserver!
  - Composite VGA Driver!
  - Write a shell for Composite
 
