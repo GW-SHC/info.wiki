@@ -39,3 +39,7 @@
   - DPDK/NFV/OpenNetVM (Neel)
   - Chrome Sandbox (Gabe)
   - Static Code Analysis (Beshoi)
+
+## Fall 2016
+ - [**9/9/2016** -- What do we do with our lives?](https://github.com/GW-SHC/info/wiki/2016-Ideas-and-Stuff)
+ - [**9/16/2016** -- Scaling Git (Phil)](https://goo.gl/RVuDBc)
