@@ -43,3 +43,18 @@
 ## Fall 2016
  - [**9/9/2016** -- What do we do with our lives?](https://github.com/GW-SHC/info/wiki/2016-Ideas-and-Stuff)
  - [**9/16/2016** -- Scaling Git (Phil)](https://goo.gl/RVuDBc)
+
+## Spring 2017
+ - Red hat filesystem
+ - memory management - persistent memory?? Garbage collection??
+ - Memory management w/ newer languages (Rust)
+ - Modern Filesystems and data structures
+ - Peripheral devices (device drivers, I/O and the horror that ensues)
+ - ARM-m3 Architecture
+ - CFE satellite applications and software
+ - Super Computers
+ - Power Consumptions / limitations
+ - [demoscene](http://www.demoscene.info/the-demoscene/)
+ - Fighter jets OS?? *pew* *pew*
+ - Apollo missions source code
+ - DPDK/NFV/OpenNetVM (Neel)
