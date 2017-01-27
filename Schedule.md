@@ -46,9 +46,9 @@
 
 ## Spring 2017
  - Red hat filesystem
- - memory management - persistent memory?? Garbage collection??
- - Memory management w/ newer languages (Rust)
- - Modern Filesystems and data structures
+ - memory management - persistent memory?? Garbage collection?? (Gregor?)
+ - Memory management w/ newer languages eg. Rust (Gregor?)
+ - Modern Filesystems and data structures (Joe)
  - Peripheral devices (device drivers, I/O and the horror that ensues)
  - ARM-m3 Architecture
  - CFE satellite applications and software
@@ -57,4 +57,5 @@
  - [demoscene](http://www.demoscene.info/the-demoscene/)
  - Fighter jets OS?? *pew* *pew*
  - Apollo missions source code
+ - cFE (Zach)
  - DPDK/NFV/OpenNetVM (Neel)
