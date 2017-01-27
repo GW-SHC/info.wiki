@@ -46,7 +46,7 @@
 
 ## Spring 2017
  - **1/3/17** -- CFE satellite applications and software
- - **1/10/17** memory management - persistent memory?? Garbage collection?? (Gregor)
+ - **1/10/17** -- memory management - persistent memory?? Garbage collection?? (Gregor)
  - Memory management w/ newer languages eg. Rust (Gregor?)
  - Modern Filesystems and data structures (Joe)
  - Real Time Overview (Luke)
