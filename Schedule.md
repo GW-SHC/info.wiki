@@ -45,13 +45,13 @@
  - [**9/16/2016** -- Scaling Git (Phil)](https://goo.gl/RVuDBc)
 
 ## Spring 2017
+ - 1/3/17 -- CFE satellite applications and software
  - Red hat filesystem
  - memory management - persistent memory?? Garbage collection?? (Gregor?)
  - Memory management w/ newer languages eg. Rust (Gregor?)
  - Modern Filesystems and data structures (Joe)
  - Peripheral devices (device drivers, I/O and the horror that ensues)
  - ARM-m3 Architecture
- - CFE satellite applications and software
  - Super Computers
  - Power Consumptions / limitations
  - [demoscene](http://www.demoscene.info/the-demoscene/)
