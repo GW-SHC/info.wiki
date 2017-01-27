@@ -45,17 +45,18 @@
  - [**9/16/2016** -- Scaling Git (Phil)](https://goo.gl/RVuDBc)
 
 ## Spring 2017
- - 1/3/17 -- CFE satellite applications and software
- - Red hat filesystem
+ - **1/3/17** -- CFE satellite applications and software
+ - Real Time Overview (Luke)
  - memory management - persistent memory?? Garbage collection?? (Gregor?)
  - Memory management w/ newer languages eg. Rust (Gregor?)
  - Modern Filesystems and data structures (Joe)
  - Peripheral devices (device drivers, I/O and the horror that ensues)
  - ARM-m3 Architecture
- - Super Computers
+ - Super Computers (Gabe?)
  - Power Consumptions / limitations
  - [demoscene](http://www.demoscene.info/the-demoscene/)
  - Fighter jets OS?? *pew* *pew*
- - Apollo missions source code
+ - Apollo missions source code (Luke?)
  - cFE (Zach)
  - DPDK/NFV/OpenNetVM (Neel)
+ - Red hat filesystem
