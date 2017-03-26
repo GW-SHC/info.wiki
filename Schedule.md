@@ -51,7 +51,7 @@
  - Memory management w/ newer languages eg. Rust (Gregor?)
  - Real Time Overview (Luke)
  - Peripheral devices (device drivers, I/O and the horror that ensues)
- - ARM-m3 Architecture (Riley)
+ - [**3/24/17** -- Cortex M Processor](https://docs.google.com/presentation/d/1syYxOv-wrBnxe3gbv-S4v3Y1zQPdhCzLLo0zbdNqcsk/edit?usp=sharing) 
  - Super Computers (Gabe?)
  - Power Consumptions / limitations
  - [demoscene](http://www.demoscene.info/the-demoscene/)
