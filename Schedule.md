@@ -43,12 +43,13 @@
 ## Fall 2016
  - [**9/9/2016** -- What do we do with our lives?](https://github.com/GW-SHC/info/wiki/2016-Ideas-and-Stuff)
  - [**9/16/2016** -- Scaling Git (Phil)](https://goo.gl/RVuDBc)
+ - [Rust: As much as possible (Gregor)](https://drive.google.com/file/d/0B84_Fs4t-QJAaGo3ekxEV2lJZkE/view?usp=sharing)
 
 ## Spring 2017
  - **1/3/17** -- CFE satellite applications and software
  - **1/10/17** -- memory management - persistent memory?? Garbage collection?? (Gregor)
  - **1/17/17** -- Modern Filesystems and data structures (Joe)
- - Memory management w/ newer languages eg. Rust (Gregor?)
+ - [Memory management, types and tradeoffs (Gregor)](https://drive.google.com/file/d/0B84_Fs4t-QJAckxTeW9JSGdTV2M/view?usp=sharing)
  - Real Time Overview (Luke)
  - Peripheral devices (device drivers, I/O and the horror that ensues)
  - [**3/24/17** -- Cortex M Processor](https://docs.google.com/presentation/d/1syYxOv-wrBnxe3gbv-S4v3Y1zQPdhCzLLo0zbdNqcsk/edit?usp=sharing) 
