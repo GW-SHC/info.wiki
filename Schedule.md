@@ -53,6 +53,7 @@
  - Real Time Overview (Luke)
  - Peripheral devices (device drivers, I/O and the horror that ensues)
  - [**3/24/17** -- Cortex M Processor](https://docs.google.com/presentation/d/1syYxOv-wrBnxe3gbv-S4v3Y1zQPdhCzLLo0zbdNqcsk/edit?usp=sharing) 
+ - [**4/7/17** From Morse to Unicode (Gregor)](https://docs.google.com/presentation/d/1fODugS5ytzBXZ_OgYU6rfbSaEku819E_52hHql1Ye18/edit?usp=sharing)
  - Super Computers (Gabe?)
  - Power Consumptions / limitations
  - [demoscene](http://www.demoscene.info/the-demoscene/)
@@ -62,4 +63,3 @@
  - DPDK/NFV/OpenNetVM (Neel)
  - Red hat filesystem
  - Type Theory 
- - Unicode, how and why? (Gregor)
