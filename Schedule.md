@@ -54,6 +54,7 @@
  - Peripheral devices (device drivers, I/O and the horror that ensues)
  - [**3/24/17** -- Cortex M Processor](https://docs.google.com/presentation/d/1syYxOv-wrBnxe3gbv-S4v3Y1zQPdhCzLLo0zbdNqcsk/edit?usp=sharing) 
  - [**4/7/17** From Morse to Unicode (Gregor)](https://docs.google.com/presentation/d/1fODugS5ytzBXZ_OgYU6rfbSaEku819E_52hHql1Ye18/edit?usp=sharing)
+ - [Binary Hacks and Bit Twiddling](https://docs.google.com/presentation/d/1PEiZfxoC29eC94Gh3xOBDDiBWW1ZyT4-jEorj9cSqRk/pub?start=false&loop=false&delayms=3000)
  - Super Computers (Gabe?)
  - Power Consumptions / limitations
  - [demoscene](http://www.demoscene.info/the-demoscene/)
