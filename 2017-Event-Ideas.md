@@ -24,7 +24,9 @@
 * Paradimes (Week 4)
 * Parsing
 * ### Cortex M
+* booting up
 * ### FPGA
+* Signal Processing ? 
 * ### Networking (how ?)
 * ### AWS (How the cloud works)
 
