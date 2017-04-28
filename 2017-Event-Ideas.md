@@ -1,0 +1,15 @@
+# Events for 2017 fall semester
+### Real Time talk (Lucas)
+### Run through an exploit (Phrack)
+### High level talk about system structure
+### Memory Hierchary / Arch
+How does a computer work
+How does an os?
+### PL:
+-Types
+-Paradimes
+-Parsing
+### Research Blurbs for each of the research groups, multiple short talks, during the middle of the
+### The machine, next gen arch, super computers
+### Demo Scene (relate to compression, IO, Compilers, Break into chunks and work on as a group end of summer, Hook?)
+### 
