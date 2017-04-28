@@ -3,8 +3,10 @@
 ### Run through an exploit (Phrack)
 ### High level talk about system structure
 ### Memory Hierchary / Arch
-How does a computer work
-How does an os?
+* How does a computer work
+* How does an os?
+* Virtualization
+* Sandboxes
 ### PL:
 * Types
 * Paradimes
@@ -14,3 +16,9 @@ How does an os?
 ### Demo Scene (relate to compression, IO, Compilers, Break into chunks and work on as a group end of summer, Hook?)
 ### How to read code / dive into a code base
 ### Networking (how ?)
+### Scaling git
+### Garbage collection
+### Cortex M
+### Tensor flow (Very Hard, very mathy, very deep)
+### FPGA
+### Chrome Sandbox
