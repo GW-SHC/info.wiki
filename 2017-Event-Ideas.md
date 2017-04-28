@@ -16,7 +16,10 @@
 * Compilation
 * Virtualization
 * Sandboxes
+* Chrome Sandbox
+
 * ### PL:
+* Garbage collection
 * Types
 * Paradimes (Week 4)
 * Parsing
@@ -35,6 +38,8 @@
 * ### Scaling git
 * ### Real Time (Week 1 Internships Robbie and Lucas)
 * ### AWS Specific lambda 
+* ### Tensor flow (Very Hard, very mathy, very deep)
+
 
 # Profesional Development
 
@@ -42,6 +47,3 @@
 * ### How to read code / dive into a code base
 
 # Unlabeled
-* ### Garbage collection
-* ### Tensor flow (Very Hard, very mathy, very deep)
-* ### Chrome Sandbox
