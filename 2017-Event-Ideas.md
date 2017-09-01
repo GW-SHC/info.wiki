@@ -7,6 +7,7 @@
 * Week 4: AWS w/ Micheal
 * Week 5: Programming Paradigms w/ Gregor
 * Week 6: Blockchains w/ Alex
+* Week 7: ??? w/ Zach
 
 # How Shit works
 
