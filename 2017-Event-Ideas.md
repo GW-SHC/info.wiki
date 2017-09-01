@@ -3,8 +3,8 @@
 # Schedule
 * Week 1: Real-time talk with Lucas and Robbie
 * Week 2: How does a computer work
-* Week 3: Demo Scene
-* Week 4: Paradigm Gregor
+* Week 3: AWS w/ Micheal
+* Week 4: Programming Paradigms w/ Gregor
 * Week 5: 
 
 # How Shit works
