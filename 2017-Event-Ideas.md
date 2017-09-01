@@ -5,7 +5,7 @@
 * Week 2: How does a computer work
 * Week 3: AWS w/ Micheal
 * Week 4: Programming Paradigms w/ Gregor
-* Week 5: 
+* Week 5: Blockchains w/ Alex
 
 # How Shit works
 
