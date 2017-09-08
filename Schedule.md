@@ -50,7 +50,7 @@
  - **1/10/17** -- memory management - persistent memory?? Garbage collection?? (Gregor)
  - **1/17/17** -- Modern Filesystems and data structures (Joe)
  - [Memory management, types and tradeoffs (Gregor)](https://drive.google.com/file/d/0B84_Fs4t-QJAckxTeW9JSGdTV2M/view?usp=sharing)
- - [Real Time Overview (Luke)] (https://drive.google.com/a/gwmail.gwu.edu/file/d/0B9mA9ukOUjQBR1VKWGkyc3drU0k/view?usp=sharing)
+ - [Real Time Overview (Luke)](https://drive.google.com/a/gwmail.gwu.edu/file/d/0B9mA9ukOUjQBR1VKWGkyc3drU0k/view?usp=sharing)
  - Peripheral devices (device drivers, I/O and the horror that ensues)
  - [**3/24/17** -- Cortex M Processor](https://docs.google.com/presentation/d/1syYxOv-wrBnxe3gbv-S4v3Y1zQPdhCzLLo0zbdNqcsk/edit?usp=sharing) 
  - [**4/7/17** From Morse to Unicode (Gregor)](https://docs.google.com/presentation/d/1fODugS5ytzBXZ_OgYU6rfbSaEku819E_52hHql1Ye18/edit?usp=sharing)
