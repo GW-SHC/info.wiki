@@ -9,8 +9,10 @@
 * Week 6: AWS w/ Micheal
 * Week 7: Blockchains w/ Alex
 * Week 8: ??? w/ Zach
-* Week 9: Supercomputers w/ Gabe
-* Week 10: How did I invent composite? w/ Gabe
+* Week 9: How did I invent composite? w/ Gabe
+
+* Week ?: Supercomputers w/ Gabe
+
 
 # How Shit works
 
