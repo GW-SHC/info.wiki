@@ -5,11 +5,12 @@
 * Week 2: How does a computer work
 * Week 3: Summer in Review
 * Week 4: Programming Paradigms w/ Gregor
-* Week 5: Project Ideas (Core Wars + Menagerie + Box11)
-* Week 6: AWS w/ Micheal
-* Week 7: Blockchains w/ Alex
-* Week 8: ??? w/ Zach
-* Week 9: How did I invent composite? w/ Gabe
+* Week 5: Learn C
+* Week 6: Project Ideas (Core Wars + Menagerie + Box11)
+* Week 7: AWS w/ Micheal
+* Week 8: Blockchains w/ Alex
+* Week 9: ??? w/ Zach
+* Week 10: How did I invent composite? w/ Gabe
 
 * Week ?: Supercomputers w/ Gabe
 
