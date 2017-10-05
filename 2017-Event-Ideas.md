@@ -6,9 +6,9 @@
 * Week 3: Summer in Review
 * Week 4: Programming Paradigms w/ Gregor
 * Week 5: Learn C
-* Week 6: Project Ideas (Core Wars + Menagerie + Box11)
-* Week 7: AWS w/ Micheal
-* Week 8: Blockchains w/ Alex
+* Week 6: Blockchains w/ Alex
+* Week 7: Project Ideas (Core Wars + Menagerie + Box11)
+* Week 8: AWS w/ Micheal
 * Week 9: ??? w/ Zach
 * Week 10: How did I invent composite? w/ Gabe
 
