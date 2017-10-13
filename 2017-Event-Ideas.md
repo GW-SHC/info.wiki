@@ -12,8 +12,7 @@
 * Week 9: Lightning Talks
 * Week 10: How did I invent composite? w/ Gabe
 * Week 11: ??? w/ Zach
-
-* Week ?: Supercomputers w/ Gabe
+* Week 12: Supercomputers w/ Gabe
 
 
 # How Shit works
