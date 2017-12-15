@@ -68,7 +68,7 @@
  - Peripheral devices (device drivers, I/O and the horror that ensues)(Seamus)
  - Midi(Zach)
  - Modern Filesystems and data structures, plan 9 (Joe)
- - Cortex M Processor (freshmen?)
+ - Cortex M Processor (Freshmen?)
  - From Morse to Unicode (Freshman)
  - Parallelism/Concurrency/Synchronization (Robbie)
  - Super Computers/Rackscale (Gabe?)
