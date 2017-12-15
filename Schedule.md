@@ -76,3 +76,4 @@
 ## Possible other talks
  - Doom code walk through
  - CFE(Zach)
+ - How git works (facebook solved the git problem)
