@@ -64,7 +64,7 @@
  - DPDK/NFV/OpenNetVM (Neel)
  - Red hat filesystem
  - Type Theory 
-##Spring 2018 (Dates TBD):
+## Spring 2018 (Dates TBD):
  - Peripheral devices (device drivers, I/O and the horror that ensues)(Seamus)
  - Midi(Zach)
  - Modern Filesystems and data structures, plan 9 (Joe)
@@ -73,6 +73,6 @@
  - Parallelism/Concurrency/Synchronization (Robbie)
  - Super Computers/Rackscale (Gabe?)
  - DPDK/NFV/OpenNetVM (Full stack) (Riley/Pat)
-##Possible other talks
+## Possible other talks
  - Doom code walk through
  - CFE(Zach)
