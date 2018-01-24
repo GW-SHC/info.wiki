@@ -69,8 +69,8 @@
  - Modern Filesystems and data structures, plan 9 (Joe)
  - From Morse to Unicode (Gregor?)
  - Parallelism/Concurrency/Synchronization (Robbie)
- - DPDK/NFV/OpenNetVM (Full stack) (Riley/Pat)
  - Super Computers/Rackscale (Gabe?)
+ - DPDK/NFV/OpenNetVM (Full stack) (Riley/Pat)
  - Cortex M Processor (Freshmen?)
 ## Possible other talks
  - Doom code walk through
