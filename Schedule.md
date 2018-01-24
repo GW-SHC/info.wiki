@@ -66,14 +66,21 @@
  - Type Theory 
 ## Spring 2018 (Dates TBD):
  - Peripheral devices (device drivers, I/O and the horror that ensues)(Seamus)
- - Midi(Zach)
  - Modern Filesystems and data structures, plan 9 (Joe)
- - Cortex M Processor (Freshmen?)
- - From Morse to Unicode (Freshman)
+ - From Morse to Unicode (Gregor?)
  - Parallelism/Concurrency/Synchronization (Robbie)
- - Super Computers/Rackscale (Gabe?)
  - DPDK/NFV/OpenNetVM (Full stack) (Riley/Pat)
+ - Super Computers/Rackscale (Gabe?)
+ - Cortex M Processor (Freshmen?)
 ## Possible other talks
  - Doom code walk through
  - CFE(Zach)
+ - Midi(Zach)
  - How git works (facebook solved the git problem)
+ - Type Theory (Gregor)
+ - VMs [How do they work?]
+ - Quantum computers
+ - Composite
+ - IPC
+ - Kernel structures
+ - Encryption
