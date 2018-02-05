@@ -68,8 +68,10 @@
  - Peripheral devices (device drivers, I/O and the horror that ensues)(Seamus)
  - Modern Filesystems and data structures, plan 9 (Joe)
  - From Morse to Unicode (Gregor?)
- - Parallelism/Concurrency/Synchronization (Robbie)
+ - AI (Kevin)
+ - Data Compression (Micheal)
  - Super Computers/Rackscale (Gabe?)
+ - Parallelism/Concurrency/Synchronization (Robbie)
  - DPDK/NFV/OpenNetVM (Full stack) (Riley/Pat)
  - Cortex M Processor (Freshmen?)
 ## Possible other talks
