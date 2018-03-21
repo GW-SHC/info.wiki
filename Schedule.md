@@ -65,6 +65,7 @@
  - Red hat filesystem
  - Type Theory 
 ## Spring 2018 (Dates TBD):
+ - [Architectural speculation, meltdown and spectre](https://github.com/GW-SHC/info/blob/master/presentations/spectre_meltdown_s18/outline.pdf)
  - Peripheral devices (device drivers, I/O and the horror that ensues)(Seamus)
  - Modern Filesystems and data structures, plan 9 (Joe)
  - From Morse to Unicode (Gregor?)
