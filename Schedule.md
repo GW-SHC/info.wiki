@@ -64,26 +64,37 @@
  - DPDK/NFV/OpenNetVM (Neel)
  - Red hat filesystem
  - Type Theory 
-## Spring 2018 (Dates TBD):
+## Spring 2018:
  - [Architectural speculation, meltdown and spectre](https://github.com/GW-SHC/info/blob/master/presentations/spectre_meltdown_s18/outline.pdf)
  - Peripheral devices (device drivers, I/O and the horror that ensues)(Seamus)
  - Modern Filesystems and data structures, plan 9 (Joe)
  - From Morse to Unicode (Gregor?)
  - AI (Kevin)
  - Data Compression (Micheal)
- - Super Computers/Rackscale (Gabe?)
  - Parallelism/Concurrency/Synchronization (Robbie)
- - DPDK/NFV/OpenNetVM (Full stack) (Riley/Pat)
+
+## Late Spring/Fall 2019 (Dates TBD):
+ - Super Computers/Rackscale (Gabe?)
  - Cortex M Processor (Freshmen?)
+ - DPDK/NFV/OpenNetVM (Full stack) (Riley/Pat)
+ - Quantum computers (Joe?)
+ - Encryption (Seamus)
+ - Type Theory (Gregor)
+ - Debugging (Gregor or Robbie)
+ - Data Compression / Information Theory (?)
+ - Virtualization (Robbo)
+ - Composite (?)
+ - ECE / CE talk (Sea bass)
+ - Over the summer 
+ - Game Physics (Kevin)
+ - Code exploration (Gabe)
+ - Netflix, press play (?)
+
 ## Possible other talks
  - Doom code walk through
  - CFE(Zach)
  - Midi(Zach)
  - How git works (facebook solved the git problem)
- - Type Theory (Gregor)
- - VMs [How do they work?]
  - Quantum computers
- - Composite
  - IPC
  - Kernel structures
- - Encryption
