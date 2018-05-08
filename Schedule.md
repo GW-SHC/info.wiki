@@ -70,7 +70,7 @@
  - Modern Filesystems and data structures, plan 9 (Joe)
  - From Morse to Unicode (Gregor?)
  - AI (Kevin)
- - Data Compression (Micheal)
+ - Data Compression (Michael)
  - Parallelism/Concurrency/Synchronization (Robbie)
 
 ## Late Spring/Fall 2019 (Dates TBD):
